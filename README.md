@@ -1,9 +1,22 @@
-
 # RIGATONI
 
 ![RIGATONI](/assets/toni.png)
 
 Rigatoni is a 3lb combat robot! She is designed to the standard [NHRL Rulebook](https://www.nhrl.io/rules), which is largely compatible/adaptable to those of [robogames](https://robogames.net/rules/combat.php) and [local competitions](https://www.robotcombatevents.com/events/6857)
+
+## Demo Videos
+
+https://github.com/user-attachments/assets/44409611-59db-4871-96ae-d37c5653b60f
+
+https://github.com/user-attachments/assets/82df3ed1-9acd-44f6-9b3c-c80e1b8e7fc2
+
+https://github.com/user-attachments/assets/12e377fd-2607-4415-a853-5e4c27056e0c
+
+## Testing Videos
+
+https://github.com/user-attachments/assets/dcdab7bd-b483-4e0d-b583-df42572fa0b7
+
+https://github.com/user-attachments/assets/ad604740-2c27-4dce-9b3e-919915197201
 
 ## CAD
 
